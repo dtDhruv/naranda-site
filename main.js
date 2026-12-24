@@ -40,9 +40,6 @@
       themeBtn.setAttribute("title", label);
     }
   };
-  var stored = function () {
-    try { var t = localStorage.getItem("theme"); return t === "dark" || t === "light" ? t : null; } catch (e) { return null; }
-  };
   applyTheme(root.getAttribute("data-theme") === "dark" ? "dark" : "light");
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
@@ -51,13 +48,6 @@
       try { localStorage.setItem("theme", next); } catch (e) {}
     });
   }
-  if (window.matchMedia) {
-    var mq = window.matchMedia("(prefers-color-scheme: dark)");
-    var onSystem = function (e) { if (!stored()) applyTheme(e.matches ? "dark" : "light"); };
-    if (mq.addEventListener) mq.addEventListener("change", onSystem);
-    else if (mq.addListener) mq.addListener(onSystem);
-  }
-
   var form = document.getElementById("quote");
   if (!form) return;
   var err = document.getElementById("form-err");
