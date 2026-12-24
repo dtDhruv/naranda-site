@@ -16,7 +16,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=202612241206">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="dark"&&t!=="light")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t)})();</script>
+<link rel="stylesheet" href="styles.css?v=202612241745">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,6 +56,8 @@
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   </defs>
 </svg>
@@ -66,15 +69,18 @@
       <svg class="mark" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 38 8v14c0 11.5-7.6 19.6-18 23C9.6 41.6 2 33.5 2 22V8z" fill="#0f2a44"/><path d="M20 6.5 33 11.6V22c0 8.6-5.4 14.8-13 17.6C12.4 36.8 7 30.6 7 22V11.6z" fill="none" stroke="#c8902a" stroke-width="2"/><path d="M14 30V15l12 15V15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span><strong>Naranda</strong><small>Insurance Brokers</small></span>
     </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><em style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Menu</em></button>
-    <nav id="menu" class="menu" aria-label="Main">
-      <a href="#business">Business</a>
-      <a href="#personal">Personal</a>
-      <a href="#claims">Claims</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-small" href="#contact">Get a quote</a>
-    </nav>
+    <div class="nav-end">
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#business">Business</a>
+        <a href="#personal">Personal</a>
+        <a href="#claims">Claims</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#contact">Get a quote</a>
+      </nav>
+      <button class="theme-btn" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="ico i-moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico i-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><em style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Menu</em></button>
+    </div>
   </div>
 </header>
 
@@ -289,6 +295,6 @@
   </div>
 </footer>
 
-<script src="main.js?v=202612241206"></script>
+<script src="main.js?v=202612241745"></script>
 </body>
 </html>

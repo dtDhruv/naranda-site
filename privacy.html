@@ -6,13 +6,21 @@
 <title>Privacy notice | Naranda Insurance Brokers</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=202612241206">
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="dark"&&t!=="light")t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t)})();</script>
+<link rel="stylesheet" href="styles.css?v=202612241745">
 </head>
 <body>
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+</svg>
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="index.html"><span><strong>Naranda</strong><small>Insurance Brokers</small></span></a>
-    <a class="btn btn-small" href="index.html#contact">Contact</a>
+    <div class="nav-end">
+      <a class="btn btn-small" href="index.html#contact">Contact</a>
+      <button class="theme-btn" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="ico i-moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ico i-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-sun"/></svg></button>
+    </div>
   </div>
 </header>
 <main class="legal">
@@ -32,5 +40,6 @@
     <p><a href="index.html">&larr; Back to home</a></p>
   </div>
 </main>
+<script src="main.js?v=202612241745"></script>
 </body>
 </html>
