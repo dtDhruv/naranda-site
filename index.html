@@ -14,6 +14,8 @@
 <meta property="og:url" content="https://naranda.in/">
 <meta property="og:locale" content="en_IN">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -37,15 +39,34 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4.5L19 8v13M9.5 21v-5h5v5M9 11h.01M15 11h.01"/></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><path d="M2 20.5c2 1 4 1 6 0s4-1 6 0 4 1 6 0M4.5 16.5 3 12h18l-1.5 4.5M6 12V8h12v4M12 8V3.5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.3 5.3L3.5 17.5l3 3 5.9-5.9a4 4 0 0 0 5.3-5.3l-2.6 2.6-2.4-.6-.6-2.4z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.5 3.5 5.2"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/><path d="M7 12.5h2.5l1.5-2.5 2 5 1.5-2.5H17"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M3 17v-3.5L5.2 8h13.6l2.2 5.5V17zM3 13.5h18"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l2 5-2.5 1.5a11 11 0 0 0 6 6L15.5 13l5 2v3.5a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </defs>
+</svg>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Naranda Insurance Brokers, home">
-      <svg class="mark" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 38 8v14c0 11.5-7.6 19.6-18 23C9.6 41.6 2 33.5 2 22V8z" fill="#0f2a44"/><path d="M20 6.5 33 11.6V22c0 8.6-5.4 14.8-13 17.6C12.4 36.8 7 30.6 7 22V11.6z" fill="none" stroke="#d99a2b" stroke-width="2"/><path d="M14 30V15l12 15V15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="mark" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 38 8v14c0 11.5-7.6 19.6-18 23C9.6 41.6 2 33.5 2 22V8z" fill="#0f2a44"/><path d="M20 6.5 33 11.6V22c0 8.6-5.4 14.8-13 17.6C12.4 36.8 7 30.6 7 22V11.6z" fill="none" stroke="#c8902a" stroke-width="2"/><path d="M14 30V15l12 15V15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span><strong>Naranda</strong><small>Insurance Brokers</small></span>
     </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><em>Menu</em></button>
     <nav id="menu" class="menu" aria-label="Main">
       <a href="#business">Business</a>
       <a href="#personal">Personal</a>
@@ -60,30 +81,33 @@
 <main id="main">
 <section class="hero" id="top">
   <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">IRDAI-licensed Direct Broker (General) &middot; CoR No. 1047</p>
-      <h1>The right cover, from the right insurer, and someone in your corner when you claim.</h1>
+    <div class="hero-copy">
+      <p class="pill"><svg class="ico"><use href="#i-shield"/></svg>IRDAI-licensed Direct Broker (General) &middot; CoR No. 1047</p>
+      <h1>The right cover, from the right insurer, and <span class="hl">someone in your corner</span> when you claim.</h1>
       <p class="lead">Naranda Insurance Brokers works for you, not for an insurance company. We study your risks, compare insurers, negotiate the terms and stay with you through renewals and claims. We work with businesses and families from our office in Matunga, Mumbai.</p>
       <div class="cta-row">
-        <a class="btn" href="#contact">Request a free review</a>
-        <a class="btn btn-ghost" href="tel:+919820056037">Call +91 98200 56037</a>
+        <a class="btn" href="#contact">Request a free review <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="tel:+919820056037"><svg class="ico"><use href="#i-phone"/></svg>+91 98200 56037</a>
       </div>
       <ul class="trust">
-        <li>Licensed by IRDAI</li>
-        <li>Compare multiple insurers</li>
-        <li>Claims support included</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Licensed by IRDAI</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Compare multiple insurers</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Claims support included</li>
       </ul>
     </div>
     <aside class="licence-card" aria-label="Licence details">
-      <h2>Licence at a glance</h2>
+      <div class="lc-head">
+        <span class="seal" aria-hidden="true"><svg class="ico"><use href="#i-shield"/></svg></span>
+        <div><p class="lc-kicker">Certificate of Registration</p><h2>Licence at a glance</h2></div>
+      </div>
       <dl>
-        <dt>Registered name</dt><dd>Naranda Insurance Brokers Private Limited</dd>
-        <dt>Category</dt><dd>Direct Broker (General)</dd>
-        <dt>IRDAI CoR No.</dt><dd>1047</dd>
-        <dt>Valid</dt><dd>21 Mar 2025 – 20 Mar 2028</dd>
-        <dt>Principal Officer</dt><dd>Rahul Thakker</dd>
+        <div><dt>Registered name</dt><dd>Naranda Insurance Brokers Private Limited</dd></div>
+        <div><dt>Category</dt><dd>Direct Broker (General)</dd></div>
+        <div class="half"><dt>IRDAI CoR No.</dt><dd class="big">1047</dd></div>
+        <div class="half"><dt>Valid</dt><dd>21 Mar 2025 –<br>20 Mar 2028</dd></div>
+        <div><dt>Principal Officer</dt><dd>Rahul Thakker</dd></div>
       </dl>
-      <a class="verify" href="https://irdai.gov.in/list-of-brokers" rel="noopener" target="_blank">Verify on the IRDAI broker list &rarr;</a>
+      <a class="verify" href="https://irdai.gov.in/list-of-brokers" rel="noopener" target="_blank">Verify on the IRDAI broker list <svg class="ico"><use href="#i-arrow"/></svg></a>
     </aside>
   </div>
 </section>
@@ -91,6 +115,7 @@
 <section class="band">
   <div class="wrap why">
     <div>
+      <p class="eyebrow light">How we work</p>
       <h2>Why use a broker?</h2>
       <p>An agent represents one insurer. A broker represents <em>you</em>. IRDAI licenses brokers to approach many insurers on the client's behalf, so we can put plans side by side and tell you plainly where they differ.</p>
     </div>
@@ -105,28 +130,32 @@
 
 <section id="business" class="section">
   <div class="wrap">
-    <p class="eyebrow">For businesses</p>
-    <h2>Commercial insurance, built around how your business actually runs</h2>
+    <div class="sec-head">
+      <p class="eyebrow">For businesses</p>
+      <h2>Commercial insurance, built around how your business actually runs</h2>
+    </div>
     <div class="cards">
-      <article class="card"><h3>Property &amp; fire</h3><p>Standard fire and special perils, business interruption (loss of profit), burglary and stock floaters for factories, warehouses, shops and offices.</p></article>
-      <article class="card"><h3>Marine &amp; transit</h3><p>Marine cargo cover for single trips or open policies on imports, exports and inland transit, and stock-throughput cover.</p></article>
-      <article class="card"><h3>Engineering</h3><p>Contractor's all risk and erection all risk cover for projects, plus machinery breakdown and electronic equipment cover.</p></article>
-      <article class="card"><h3>Liability</h3><p>Public and product liability, commercial general liability, professional indemnity, directors &amp; officers (D&amp;O) and cyber liability.</p></article>
-      <article class="card"><h3>Employee benefits</h3><p>Group health (mediclaim), group personal accident and employee compensation, with help onboarding staff and handling their claims.</p></article>
-      <article class="card"><h3>Fleet &amp; commercial motor</h3><p>Goods carriers, passenger vehicles and company fleets, with renewals tracked in one place.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-building"/></svg></span><h3>Property &amp; fire</h3><p>Standard fire and special perils, business interruption (loss of profit), burglary and stock floaters for factories, warehouses, shops and offices.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-ship"/></svg></span><h3>Marine &amp; transit</h3><p>Marine cargo cover for single trips or open policies on imports, exports and inland transit, and stock-throughput cover.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-tool"/></svg></span><h3>Engineering</h3><p>Contractor's all risk and erection all risk cover for projects, plus machinery breakdown and electronic equipment cover.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-shield"/></svg></span><h3>Liability</h3><p>Public and product liability, commercial general liability, professional indemnity, directors &amp; officers (D&amp;O) and cyber liability.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-users"/></svg></span><h3>Employee benefits</h3><p>Group health (mediclaim), group personal accident and employee compensation, with help onboarding staff and handling their claims.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-truck"/></svg></span><h3>Fleet &amp; commercial motor</h3><p>Goods carriers, passenger vehicles and company fleets, with renewals tracked in one place.</p></article>
     </div>
   </div>
 </section>
 
 <section id="personal" class="section alt">
   <div class="wrap">
-    <p class="eyebrow">For you and your family</p>
-    <h2>Personal insurance without the sales pressure</h2>
-    <div class="cards">
-      <article class="card"><h3>Health insurance</h3><p>Family floater, individual, senior citizen and top-up plans. We explain room-rent limits, waiting periods and co-pay before you buy, not after you claim.</p></article>
-      <article class="card"><h3>Motor insurance</h3><p>Comprehensive and third-party cover for cars and two-wheelers, with add-ons such as zero depreciation explained in plain words.</p></article>
-      <article class="card"><h3>Home insurance</h3><p>Cover for your building and its contents against fire, flood, burglary and other perils, whether you own or rent.</p></article>
-      <article class="card"><h3>Travel &amp; accident</h3><p>Overseas travel, student travel and personal accident policies.</p></article>
+    <div class="sec-head">
+      <p class="eyebrow">For you and your family</p>
+      <h2>Personal insurance without the sales pressure</h2>
+    </div>
+    <div class="cards cards-4">
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-heart"/></svg></span><h3>Health insurance</h3><p>Family floater, individual, senior citizen and top-up plans. We explain room-rent limits, waiting periods and co-pay before you buy, not after you claim.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-car"/></svg></span><h3>Motor insurance</h3><p>Comprehensive and third-party cover for cars and two-wheelers, with add-ons such as zero depreciation explained in plain words.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-home"/></svg></span><h3>Home insurance</h3><p>Cover for your building and its contents against fire, flood, burglary and other perils, whether you own or rent.</p></article>
+      <article class="card"><span class="icon"><svg class="ico"><use href="#i-globe"/></svg></span><h3>Travel &amp; accident</h3><p>Overseas travel, student travel and personal accident policies.</p></article>
     </div>
     <p class="note">Naranda is licensed for general insurance, which includes health insurance. We do not sell life insurance or investment products.</p>
   </div>
@@ -138,15 +167,18 @@
       <p class="eyebrow">Claims support</p>
       <h2>A claim is when a policy proves its worth. We make sure it does.</h2>
       <p>When something goes wrong, call us first. We tell you what to document, notify the insurer, deal with the surveyor and push for a fair, timely settlement. When a claim is disputed, we walk you through the grievance route, up to the Insurance Ombudsman.</p>
-      <a class="btn" href="#contact">Talk to us about a claim</a>
+      <a class="btn" href="#contact">Talk to us about a claim <svg class="ico"><use href="#i-arrow"/></svg></a>
     </div>
-    <ul class="checklist">
-      <li>Immediate guidance on intimation and evidence</li>
-      <li>Coordination with surveyors and loss assessors</li>
-      <li>Documentation prepared and checked before submission</li>
-      <li>Follow-up with the insurer until settlement</li>
-      <li>Help with grievances and Ombudsman complaints</li>
-    </ul>
+    <div class="panel">
+      <p class="panel-title">What we handle for you</p>
+      <ul class="checklist">
+        <li><svg class="ico"><use href="#i-check"/></svg>Immediate guidance on intimation and evidence</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Coordination with surveyors and loss assessors</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Documentation prepared and checked before submission</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Follow-up with the insurer until settlement</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Help with grievances and Ombudsman complaints</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -163,7 +195,10 @@
       <div>
         <h3>Rahul Thakker</h3>
         <p class="role">Principal Officer</p>
-        <p><a href="mailto:rahul.thakker@naranda.in">rahul.thakker@naranda.in</a></p>
+        <p class="person-links">
+          <a href="mailto:rahul.thakker@naranda.in"><svg class="ico"><use href="#i-mail"/></svg>rahul.thakker@naranda.in</a>
+          <a href="tel:+919820056037"><svg class="ico"><use href="#i-phone"/></svg>+91 98200 56037</a>
+        </p>
       </div>
     </div>
   </div>
@@ -171,12 +206,16 @@
 
 <section id="faq" class="section">
   <div class="wrap narrow">
-    <p class="eyebrow">FAQ</p>
-    <h2>Common questions</h2>
-    <details><summary>Does using a broker cost more?</summary><p>Usually not. Brokers are paid by insurers at rates set by IRDAI regulations, and those rates are already part of the premium. For some specialised risk-management work, a separately agreed fee may apply. If so, we tell you in writing before we begin.</p></details>
-    <details><summary>How do I check that Naranda is licensed?</summary><p>Search for "Naranda" in the official IRDAI list of brokers at irdai.gov.in. Our Certificate of Registration number is 1047, and the category is Direct Broker (General).</p></details>
-    <details><summary>Can you review the policies I already have?</summary><p>Yes. Send us your current schedules and wordings. We will point out the gaps, the overlaps and any sums insured that look too low, at no obligation.</p></details>
-    <details><summary>Which insurers do you work with?</summary><p>As a broker we can approach the general and health insurers registered with IRDAI. We recommend the ones that best fit your risk, cover needs and budget.</p></details>
+    <div class="sec-head center">
+      <p class="eyebrow">FAQ</p>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Does using a broker cost more?</summary><p>Usually not. Brokers are paid by insurers at rates set by IRDAI regulations, and those rates are already part of the premium. For some specialised risk-management work, a separately agreed fee may apply. If so, we tell you in writing before we begin.</p></details>
+      <details><summary>How do I check that Naranda is licensed?</summary><p>Search for "Naranda" in the official IRDAI list of brokers at irdai.gov.in. Our Certificate of Registration number is 1047, and the category is Direct Broker (General).</p></details>
+      <details><summary>Can you review the policies I already have?</summary><p>Yes. Send us your current schedules and wordings. We will point out the gaps, the overlaps and any sums insured that look too low, at no obligation.</p></details>
+      <details><summary>Which insurers do you work with?</summary><p>As a broker we can approach the general and health insurers registered with IRDAI. We recommend the ones that best fit your risk, cover needs and budget.</p></details>
+    </div>
   </div>
 </section>
 
@@ -185,21 +224,19 @@
     <div>
       <p class="eyebrow">Contact</p>
       <h2>Get a quote or a free policy review</h2>
-      <address>
-        <strong>Naranda Insurance Brokers Private Limited</strong><br>
-        Flat No. 101, 1st Floor, Pragati Paradise,<br>
-        601-C, Dr. Ambedkar Road, Matunga,<br>
-        Mumbai 400019, Maharashtra
-      </address>
-      <p class="contact-lines">
-        <a href="tel:+919820056037">+91 98200 56037</a><br>
-        <a href="mailto:rahul.thakker@naranda.in">rahul.thakker@naranda.in</a><br>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Pragati+Paradise+601-C+Dr+Ambedkar+Road+Matunga+Mumbai+400019" target="_blank" rel="noopener">Open in Google Maps &rarr;</a>
-      </p>
+      <p class="muted">Tell us what you need, and we'll get back to you.</p>
+      <ul class="contact-list">
+        <li><span class="icon sm"><svg class="ico"><use href="#i-pin"/></svg></span><div><strong>Office</strong>Flat No. 101, 1st Floor, Pragati Paradise, 601-C, Dr. Ambedkar Road, Matunga, Mumbai 400019<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Pragati+Paradise+601-C+Dr+Ambedkar+Road+Matunga+Mumbai+400019" target="_blank" rel="noopener">Open in Google Maps</a></div></li>
+        <li><span class="icon sm"><svg class="ico"><use href="#i-phone"/></svg></span><div><strong>Phone &amp; WhatsApp</strong><a href="tel:+919820056037">+91 98200 56037</a></div></li>
+        <li><span class="icon sm"><svg class="ico"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:rahul.thakker@naranda.in">rahul.thakker@naranda.in</a></div></li>
+      </ul>
     </div>
     <form id="quote" class="form" novalidate>
-      <label>Your name<input name="name" required autocomplete="name"></label>
-      <label>Phone<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+      <p class="form-title">Send an enquiry</p>
+      <div class="row2">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+      </div>
       <label>I'm interested in
         <select name="interest">
           <option>Business insurance</option>
@@ -228,17 +265,26 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <strong>Naranda Insurance Brokers Private Limited</strong>
-        <p>IRDAI Certificate of Registration No. 1047 &middot; Category: Direct Broker (General) &middot; Valid 21-03-2025 to 20-03-2028 &middot; Principal Officer: Rahul Thakker</p>
-        <p>Registered office: Flat No. 101, 1st Floor, Pragati Paradise, 601-C, Dr. Ambedkar Road, Matunga, Mumbai 400019.</p>
+        <div class="brand foot-brand">
+          <svg class="mark" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 38 8v14c0 11.5-7.6 19.6-18 23C9.6 41.6 2 33.5 2 22V8z" fill="#fff"/><path d="M20 6.5 33 11.6V22c0 8.6-5.4 14.8-13 17.6C12.4 36.8 7 30.6 7 22V11.6z" fill="none" stroke="#c8902a" stroke-width="2"/><path d="M14 30V15l12 15V15" fill="none" stroke="#0f2a44" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span><strong>Naranda</strong><small>Insurance Brokers</small></span>
+        </div>
+        <p>Naranda Insurance Brokers Private Limited<br>IRDAI CoR No. 1047 &middot; Direct Broker (General)<br>Valid 21-03-2025 to 20-03-2028 &middot; Principal Officer: Rahul Thakker</p>
       </div>
       <div>
-        <strong>Grievances</strong>
+        <p class="foot-h">Registered office</p>
+        <p>Flat No. 101, 1st Floor, Pragati Paradise, 601-C, Dr. Ambedkar Road, Matunga, Mumbai 400019</p>
+        <p><a href="tel:+919820056037">+91 98200 56037</a> &middot; <a href="mailto:rahul.thakker@naranda.in">rahul.thakker@naranda.in</a></p>
+      </div>
+      <div>
+        <p class="foot-h">Grievances</p>
         <p>Write to <a href="mailto:rahul.thakker@naranda.in">rahul.thakker@naranda.in</a>. If you are not satisfied, you can escalate through IRDAI's <a href="https://bimabharosa.irdai.gov.in" target="_blank" rel="noopener">Bima Bharosa</a> portal or approach the <a href="https://www.cioins.co.in" target="_blank" rel="noopener">Insurance Ombudsman</a>.</p>
       </div>
     </div>
-    <p class="disclaimer">Insurance is the subject matter of solicitation. For details on risk factors, terms, conditions and exclusions, read the policy wording and sales brochure carefully before concluding a sale. Naranda Insurance Brokers acts as a broker and does not underwrite risk; insurance is underwritten by the respective insurer.</p>
-    <p class="disclaimer"><strong>Beware of spurious calls and fictitious offers.</strong> IRDAI does not sell insurance, announce bonuses or invest premiums. If you receive such a call, please lodge a police complaint.</p>
+    <div class="disclaimers">
+      <p>Insurance is the subject matter of solicitation. For details on risk factors, terms, conditions and exclusions, read the policy wording and sales brochure carefully before concluding a sale. Naranda Insurance Brokers acts as a broker and does not underwrite risk; insurance is underwritten by the respective insurer.</p>
+      <p><strong>Beware of spurious calls and fictitious offers.</strong> IRDAI does not sell insurance, announce bonuses or invest premiums. If you receive such a call, please lodge a police complaint.</p>
+    </div>
     <p class="copy">&copy; <span id="yr">2026</span> Naranda Insurance Brokers Private Limited &middot; <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
